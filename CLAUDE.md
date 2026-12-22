@@ -33,4 +33,4 @@ Réponds et commente le code **en français**. Noms de classes, méthodes et fic
 
 ## L'utilisateur
 
-Étudiant en BTS CIEL, il joue sur des serveurs Naruto RP et connaît bien le fonctionnement RP (grades, staff, whitelist). Il teste dans l'éditeur s&box sur son PC (Windows). Explications claires et courtes, sans jargon inutile.
+Le propriétaire joue sur des serveurs Naruto RP et connaît bien le fonctionnement RP (grades, staff, whitelist). Il teste dans l'éditeur s&box sur son PC (Windows). Explications claires et courtes, sans jargon inutile.
